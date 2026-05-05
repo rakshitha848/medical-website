@@ -1,0 +1,85 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #eaffea;
+  margin: 0;
+}
+
+/*  SLIDER  */
+.slider {
+  width: 100%;          
+  height: 90vh;
+  position: relative;
+  overflow: hidden;     
+}
+
+/* Hide all slides */
+.slide {
+  display: none;
+  width: 100%;          
+  height: 100%;
+}
+
+/* Show only active */
+.slide.active {
+  display: block;
+}
+
+/* Image full screen */
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BUTTONS  */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+/*  PRODUCTS  */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px lightgreen;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/*  MESSAGE POPUP */
+#msg {
+  position: fixed;
+  top: 20px;
+  left: 50%;                 /* FIXED */
+  transform: translateX(-50%);
+  background: green;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: none;
+}

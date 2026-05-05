@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Medical Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">Medical Website </h1>
+<div id="msg"></div>
+
+
+
+<div class="slider">
+
+  <div class="slide active">
+    <img src="m1.jpg">
+  </div>
+
+  <div class="slide">
+    <img src="m77.webp">
+  </div>
+
+  <div class="slide">
+    <img src="m88.jpg">
+  </div>
+
+  <div class="slide">
+    <img src="m44.jpg">
+  </div>
+
+  <div class="slide">
+    <img src="m5.webp">
+  </div>
+  <div class="slide">
+    <img src="m6.jpg">
+  </div>
+
+  <!-- Buttons -->
+  <button class="prev" onclick="prevSlide()">❮</button>
+  <button class="next" onclick="nextSlide()">❯</button>
+
+</div>
+<h2>Medical Products</h2>
+
+<div class="container">
+
+  <!-- 1 -->
+  <div class="card">
+    <img src="parace.jpg">
+    <h3>Paracetamol</h3>
+    <p>₹2</p>
+    Qty: <input type="number" value="1" id="q1">
+    <button onclick="addToCart('Paracetamol',2,'q1')">Add to Cart</button>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <img src="dloooo.jfif">
+    <h3>Dolo 650</h3>
+    <p>₹34</p>
+    Qty: <input type="number" value="1" id="q2">
+    <button onclick="addToCart('Dolo 650',34,'q2')">Add to Cart</button>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <img src="ce.jfif">
+    <h3>cetirizine</h3>
+    <p>₹35</p>
+    Qty: <input type="number" value="1" id="q3">
+    <button onclick="addToCart('cetirizine',35,'q3')">Add to Cart</button>
+  </div>
+
+  <!-- 4 -->
+  <div class="card">
+    <img src="vt.jfif">
+    <h3>Vitamin C</h3>
+    <p>₹23.94</p>
+    Qty: <input type="number" value="1" id="q4">
+    <button onclick="addToCart('Vitamin C',23.94  ,'q4')">Add to Cart</button>
+  </div>
+
+  <!-- 5 -->
+  <div class="card">
+    <img src="ixdo.jfif">
+    <h3>Ibuprofen</h3>
+    <p>₹20</p>
+    Qty: <input type="number" value="1" id="q5">
+    <button onclick="addToCart('Ibuprofen',20,'q5')">Add to Cart</button>
+  </div>
+
+  <!-- 6 -->
+  <div class="card">
+    <img src="az.jfif">
+    <h3>Azithromycin</h3>
+    <p>₹150</p>
+    Qty: <input type="number" value="1" id="q6">
+    <button onclick="addToCart('Azithromycin',150,'q6')">Add to Cart</button>
+  </div>
+
+  <!-- 7 -->
+  <div class="card">
+    <img src="ors.jfif">
+    <h3>ORS Pack</h3>
+    <p>₹20</p>
+    Qty: <input type="number" value="1" id="q7">
+    <button onclick="addToCart('ORS Pack',20,'q7')">Add to Cart</button>
+  </div>
+
+  <!-- 8 -->
+  <div class="card">
+    <img src="csy.jfif">
+    <h3>Cough Syrup</h3>
+    <p>₹84</p>
+    Qty: <input type="number" value="1" id="q8">
+    <button onclick="addToCart('Cough Syrup',84,'q8')">Add to Cart</button>
+  </div>
+
+  <!-- 9 -->
+  <div class="card">
+    <img src="ins.jfif">
+    <h3>Insulin</h3>
+    <p>₹93</p>
+    Qty: <input type="number" value="1" id="q9">
+    <button onclick="addToCart('Insulin',93,'q9')">Add to Cart</button>
+  </div>
+
+  <!-- 10 -->
+  <div class="card">
+    <img src="act.jfif">
+    <h3>Antacid</h3>
+    <p>₹40</p>
+    Qty: <input type="number" value="1" id="q10">
+    <button onclick="addToCart('Antacid',40,'q10')">Add to Cart</button>
+  </div>
+
+  <!-- 11 -->
+  <div class="card">
+    <img src="cu.jfif">
+    <h3>Calcium Tablets</h3>
+    <p>₹110</p>
+    Qty: <input type="number" value="1" id="q11">
+    <button onclick="addToCart('Calcium Tablets',110,'q11')">Add to Cart</button>
+  </div>
+
+  <!-- 12 -->
+  <div class="card">
+    <img src="mu.jfif">
+    <h3>Multivitamins</h3>
+    <p>₹140</p>
+    Qty: <input type="number" value="1" id="q12">
+    <button onclick="addToCart('Multivitamins',140,'q12')">Add to Cart</button>
+  </div>
+
+  <!-- 13 -->
+  <div class="card">
+    <img src="bl.jfif">
+    <h3>Blood Pressure Kit</h3>
+    <p>₹900</p>
+    Qty: <input type="number" value="1" id="q13">
+    <button onclick="addToCart('BP Kit',900,'q13')">Add to Cart</button>
+  </div>
+
+  <!-- 14 -->
+  <div class="card">
+    <img src="thre.jfif">
+    <h3>Thermometer</h3>
+    <p>₹150</p>
+    Qty: <input type="number" value="1" id="q14">
+    <button onclick="addToCart('Thermometer',150,'q14')">Add to Cart</button>
+  </div>
+
+  <!-- 15 -->
+  <div class="card">
+    <img src="hs.jfif">
+    <h3>Hand Sanitizer</h3>
+    <p>₹70</p>
+    Qty: <input type="number" value="1" id="q15">
+    <button onclick="addToCart('Sanitizer',70,'q15')">Add to Cart</button>
+  </div>
+
+  <!-- 16 -->
+  <div class="card">
+    <img src="fas.jfif">
+    <h3>Face Mask Pack</h3>
+    <p>₹50</p>
+    Qty: <input type="number" value="1" id="q16">
+    <button onclick="addToCart('Face Mask',50,'q16')">Add to Cart</button>
+  </div>
+
+  <!-- 17 -->
+  <div class="card">
+    <img src="gl.webp">
+    <h3>Glucose Powder</h3>
+    <p>₹60</p>
+    Qty: <input type="number" value="1" id="q17">
+    <button onclick="addToCart('Glucose Powder',60,'q17')">Add to Cart</button>
+  </div>
+
+  <!-- 18 -->
+  <div class="card">
+    <img src="panin re.jfif">
+    <h3>Pain Relief Spray</h3>
+    <p>₹130</p>
+    Qty: <input type="number" value="1" id="q18">
+    <button onclick="addToCart('Pain Spray',130,'q18')">Add to Cart</button>
+  </div>
+
+  <!-- 19 -->
+  <div class="card">
+    <img src="br.jfif">
+    <h3>Bandage Roll</h3>
+    <p>₹25</p>
+    Qty: <input type="number" value="1" id="q19">
+    <button onclick="addToCart('Bandage',25,'q19')">Add to Cart</button>
+  </div>
+
+  <!-- 20 -->
+  <div class="card">
+    <img src="fab.jfif">
+    <h3>First Aid Kit</h3>
+    <p>₹250</p>
+    Qty: <input type="number" value="1" id="q20">
+    <button onclick="addToCart('First Aid Kit',250,'q20')">Add to Cart</button>
+  </div>
+  <div class="card">
+  <img src="dp.jfif">
+  <h3>Digital Pulse Oximeter</h3>
+  <p>₹350</p>
+  
+  Qty: <input type="number" value="1" id="q21">
+  <button onclick="addToCart('Pulse Oximeter',350,'q21')">Add to Cart</button>
+</div>
+
+</div>
+
+<!-- ===== CART ===== -->
+
+
+<!-- ===== CUSTOMER ===== -->
+
+  
+<script src="app.js"></script>
+
+</body>
+</html>
